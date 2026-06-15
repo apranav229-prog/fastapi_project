@@ -1,0 +1,17 @@
+[project]
+name = "fastapi-tutorial"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "fastapi>=0.136.3",
+    "fastapi-users[sqlalchemy]>=15.0.5",
+    "imagekitio<5",
+    "python-dotenv>=1.2.2",
+    "uvicorn[standard]>=0.48.0",
+    "SQLAlchemy>=2.0.0",
+    "streamlit>=1.58.0",
+    "requests>=2.34.2",
+]
